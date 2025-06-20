@@ -1,0 +1,12 @@
+version: "3"
+
+services:
+  langbot:
+    image: rockchin/langbot:latest
+    container_name: langbot
+    volumes:
+      - ./data:/app/data
+      - ./plugins:/app/plugins
+    restart: on-failure
+    network_mode: host  # 使用主机网络模式
+
